@@ -352,7 +352,9 @@
     "pillar": "/scene/crypto-trading/",
     "commercialLevel": "level3",
     "nextStep": "查看 2026 Web3 与加密交易安全专线推荐",
-    "status": "pending"
+    "status": "published",
+    "publishedDate": "2026-11-29",
+    "wordCount": 5840
   },
   {
     "id": "matrix-018",
