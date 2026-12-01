@@ -373,7 +373,9 @@
     "pillar": "/scene/gaming-acceleration/",
     "commercialLevel": "level2",
     "nextStep": "查看 2026 低延迟游戏专线机场横评",
-    "status": "pending"
+    "status": "published",
+    "publishedDate": "2026-12-01",
+    "wordCount": 5933
   },
   {
     "id": "matrix-019",
