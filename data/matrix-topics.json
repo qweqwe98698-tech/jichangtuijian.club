@@ -394,7 +394,9 @@
     "pillar": "/dedicated-line-airport/",
     "commercialLevel": "level3",
     "nextStep": "查看全节点支持多入口 BGP 调度的品牌推荐",
-    "status": "pending"
+    "status": "published",
+    "publishedDate": "2026-12-05",
+    "wordCount": 6577
   },
   {
     "id": "matrix-020",
