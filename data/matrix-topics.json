@@ -415,6 +415,8 @@
     "pillar": "/tutorial/openwrt-openclash/",
     "commercialLevel": "level2",
     "nextStep": "查看优质专线节点与 DNS 优化适配方案",
-    "status": "pending"
+    "status": "published",
+    "publishedDate": "2026-12-17",
+    "wordCount": 7612
   }
 ]
